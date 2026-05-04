@@ -47,7 +47,7 @@ idna==3.11
     #   anyio
     #   httpx
     #   requests
-protobuf==6.33.6
+protobuf==7.34.1
     # via databricks-sdk
 pyasn1==0.6.3
     # via pyasn1-modules
