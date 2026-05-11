@@ -9,7 +9,7 @@ anyio==4.13.0
     #   httpx
     #   starlette
     #   watchfiles
-certifi==2026.2.25
+certifi==2026.4.22
     # via
     #   httpcore
     #   httpx
@@ -18,7 +18,7 @@ cffi==2.0.0 ; platform_python_implementation != 'PyPy'
     # via cryptography
 charset-normalizer==3.4.7
     # via requests
-click==8.3.2
+click==8.3.3
     # via uvicorn
 colorama==0.4.6 ; sys_platform == 'win32'
     # via
@@ -26,11 +26,11 @@ colorama==0.4.6 ; sys_platform == 'win32'
     #   uvicorn
 cryptography==46.0.7
     # via google-auth
-databricks-sdk==0.105.0
+databricks-sdk==0.106.0
     # via meta-conversions-api-app
-fastapi==0.136.0
+fastapi==0.136.1
     # via meta-conversions-api-app
-google-auth==2.49.2
+google-auth==2.52.0
     # via databricks-sdk
 h11==0.16.0
     # via
@@ -42,7 +42,7 @@ httptools==0.7.1
     # via uvicorn
 httpx==0.28.1
     # via meta-conversions-api-app
-idna==3.11
+idna==3.14
     # via
     #   anyio
     #   httpx
@@ -55,15 +55,15 @@ pyasn1-modules==0.4.2
     # via google-auth
 pycparser==3.0 ; implementation_name != 'PyPy' and platform_python_implementation != 'PyPy'
     # via cffi
-pydantic==2.13.2
+pydantic==2.13.4
     # via
     #   fastapi
     #   meta-conversions-api-app
-pydantic-core==2.46.2
+pydantic-core==2.46.4
     # via pydantic
 python-dotenv==1.2.2
     # via uvicorn
-python-multipart==0.0.26
+python-multipart==0.0.28
     # via meta-conversions-api-app
 pyyaml==6.0.3
     # via
@@ -85,9 +85,9 @@ typing-inspection==0.4.2
     # via
     #   fastapi
     #   pydantic
-urllib3==2.6.3
+urllib3==2.7.0
     # via requests
-uvicorn==0.44.0
+uvicorn==0.46.0
     # via meta-conversions-api-app
 uvloop==0.22.1 ; platform_python_implementation != 'PyPy' and sys_platform != 'cygwin' and sys_platform != 'win32'
     # via uvicorn
